@@ -1,0 +1,84 @@
+{
+	"info": {
+		"_postman_id": "14295713-0e71-44ab-a50c-23f9c238de2f",
+		"name": "ShreejiQuerry",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "25062124"
+	},
+	"item": [
+		{
+			"name": "Shreeji-login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"UserName\":\"hr@shreejiquarry.com\",\r\n    \"Password\" : \"1234\",\r\n    \"authkey\" : \"Shreeji@123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://accueracloud.com:44308/api/token",
+					"protocol": "https",
+					"host": [
+						"accueracloud",
+						"com"
+					],
+					"port": "44308",
+					"path": [
+						"api",
+						"token"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Shreeji-DATA",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJJbnZlbnRvcnlTZXJ2aWNlQWNjZXNzVG9rZW4iLCJqdGkiOiIzNDBiYTU1Ny02NmIwLTRlNDYtYWRjOC1jYmQwN2Y3M2UwYzMiLCJpYXQiOiIzLzMxLzIwMjUgMTI6MjM6MTkgUE0iLCJJZCI6Ijc0MjYyMiIsIlVzZXJJRCI6IjEiLCJDb21wYW55SWQiOiI0NTU5IiwiRW1haWwiOiJockBzaHJlZWppcXVhcnJ5LmNvbSIsIlBhc3N3b3JkIjoiMTIzNCIsIkF1dGhLZXkiOiJTaHJlZWppQDEyMyIsImV4cCI6MTgyOTgyMzc5OSwiaXNzIjoiSW52ZW50b3J5QXV0aGVudGljYXRpb25TZXJ2ZXIiLCJhdWQiOiJJbnZldG9yeVNlcnZpY2VQb3N0bWFuQ2xpZW50In0.BNmdPXMaTMwqK1TJ3ZEpujfD0yteZh6Qg8Bv093jezQ",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"employeeId\":\"0\",\r\n  \"fromDate\": \"2025-03-01T00:00:00\",\r\n  \"toDate\": \"2025-03-02T23:59:59\"\r\n  \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://accueracloud.com:44308/api/Timesheetpunchclocks/GetPunchData",
+					"protocol": "https",
+					"host": [
+						"accueracloud",
+						"com"
+					],
+					"port": "44308",
+					"path": [
+						"api",
+						"Timesheetpunchclocks",
+						"GetPunchData"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
